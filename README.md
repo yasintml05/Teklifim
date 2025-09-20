@@ -1,0 +1,2 @@
+# Teklifim
+Aşkk
